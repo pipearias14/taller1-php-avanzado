@@ -1,0 +1,14 @@
+{
+    "name": "piparias/taller-php-avanzado",
+    "description": "taller 1",
+    "autoload": {
+        "psr-4": {
+            "Piparias\\TallerPhpAvanzado\\": "src/"
+        }
+    },
+    "require": {
+        "dompdf/dompdf": "^3.1",
+        "vlucas/phpdotenv": "^5.6",
+        "symfony/mailer": "^7.3"
+    }
+}

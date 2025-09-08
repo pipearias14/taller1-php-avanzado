@@ -1,0 +1,2 @@
+# Ignorar el archivo con las variables de entorno y contraseñas
+.env
